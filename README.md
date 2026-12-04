@@ -30,7 +30,7 @@ Optional Cloudinary keys go in `backend/.env`.
 | ------- | ------------------------- | ------------ |
 | Admin   | admin@edusphere.com       | Admin@123    |
 | Faculty | maya.chen@edusphere.com   | Faculty@123  |
-| Student | noah.patel@edusphere.com  | Hell@123     |
+| Student | noah.patel@edusphere.com  | Student@123     |
 
 ## Creating accounts
 
